@@ -27,4 +27,4 @@ grayscale.cu: CUDA grayscale implementation
 blur.cu: CUDA Gaussian blur implementation
 sobel.cu: CUDA Sobel edge detection implementation
 # Author
-SANTHOSH KUMAR S SB.Tech Artificial Intelligence and Data Science Saveetha Engineering College
+SANTHOSH KUMAR S S B.Tech Artificial Intelligence and Data Science Saveetha Engineering College
